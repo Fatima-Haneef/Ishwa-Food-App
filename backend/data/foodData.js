@@ -1,4 +1,4 @@
-// backend/data/foodData.js
+// Static food items
 const foodItems = [
   {
     name: "Margherita Pizza",
@@ -6,7 +6,7 @@ const foodItems = [
     image: "/images/pizza.jpg",
     description: "Classic cheese pizza with fresh basil",
     price: 2000,
-    available: true
+    available: true,
   },
   {
     name: "Chicken Biryani",
@@ -14,7 +14,7 @@ const foodItems = [
     image: "/images/biryani.jpg",
     description: "Spicy chicken biryani with raita",
     price: 850,
-    available: true
+    available: true,
   },
   {
     name: "Cake",
@@ -22,7 +22,7 @@ const foodItems = [
     image: "/images/cake.jpg",
     description: "Delicious cake",
     price: 900,
-    available: true
+    available: true,
   },
   {
     name: "Fish",
@@ -30,223 +30,200 @@ const foodItems = [
     image: "/images/fish.jpg",
     description: "Grilled fish with spices",
     price: 650,
-    available: true
+    available: true,
   },
-    {
+  {
     name: "Mutton",
     category: "Qorma",
     image: "/images/mutton.jpg",
-    description: "Mutton Qorma is delicious",
+    description: "Mutton Qorma",
     price: 850,
-    available: true
+    available: true,
   },
-    {
-    name: "burger",
+  {
+    name: "Burger",
     category: "Fast Food",
     image: "/images/burger.jpg",
-    description: "Burger is so spicy",
+    description: "Spicy burger",
     price: 450,
-    available: true
+    available: true,
   },
-    {
+  {
     name: "Coffee",
     category: "Latte",
-    image: "/images/Screenshot_17-7-2025_34631_.jpeg",
-    description: "coffee is so cool",
+    image: "/images/coffe.jpeg",
+    description: "Hot coffee",
     price: 750,
-    available: true
+    available: true,
   },
- {
+  {
     name: "Wings",
     category: "Fast Food",
     image: "/images/wings.jpg",
-    description: "Grilled fish with spices",
+    description: "Crispy wings",
     price: 950,
-    available: true
+    available: true,
   },
- {
+  {
     name: "Momos",
     category: "Sea Food",
     image: "/images/momos.jpg",
-    description: "Its so Delicious",
+    description: "Dumplings",
     price: 650,
-    available: true
+    available: true,
   },
-   {
-    name: "Egg fried Rice",
+  {
+    name: "Egg Fried Rice",
     category: "Rice",
     image: "/images/egg.jpg",
-    description: "Rice is favourite food  with spices",
+    description: "Fried rice with egg",
     price: 550,
-    available: true
+    available: true,
   },
-
-
- {
-    name: "Prowns",
+  {
+    name: "Prawns",
     category: "Sea Food",
     image: "/images/jihnge.jpg",
-    description: "Its a Delicious ",
+    description: "Prawns",
     price: 1950,
-    available: true
+    available: true,
   },
-
- {
-    name: "vegetable rice",
+  {
+    name: "Vegetable Rice",
     category: "Rice",
     image: "/images/rice.jpg",
     description: "",
     price: 650,
-    available: true
+    available: true,
   },
- {
+  {
     name: "Tea",
     category: "Latte",
     image: "/images/tea.jpg",
-    description: "Green tea  is  very tasty",
+    description: "Green tea",
     price: 250,
-    available: true
+    available: true,
   },
- {
-    name: "Coffee",
+  {
+    name: "Cup Coffee",
     category: "Latte",
     image: "/images/cup.jpg",
-    description: "tea  is  very tasty",
+    description: "Hot cup of coffee",
     price: 250,
-    available: true
+    available: true,
   },
-{
+  {
     name: "Snacks",
-    category: "Latte",
+    category: "Snacks",
     image: "/images/samosa.jpg",
-    description: " tasty",
+    description: "Tasty snacks",
     price: 250,
-    available: true
+    available: true,
   },
-{
+  {
     name: "Donuts",
     category: "Sweet Dish",
     image: "/images/donuts.jpg",
-    description: "Delicious cake",
+    description: "Donuts",
     price: 500,
-    available: true
+    available: true,
   },
   {
-    name: "Gulab jamun",
+    name: "Gulab Jamun",
     category: "Sweet Dish",
     image: "/images/gulabjaman.jpg",
-    description: "Delicious",
+    description: "Sweet dessert",
     price: 1000,
-    available: true
+    available: true,
   },
   {
     name: "Biscuit",
     category: "Sweet Dish",
     image: "/images/biscuit.jpg",
-    description: "Delicious",
+    description: "Biscuits",
     price: 800,
-    available: true
+    available: true,
   },
   {
-    name: "White karahi",
+    name: "White Karahi",
     category: "Qorma",
-    image: "/images/white karahi.jpg",
-    description: "Its a very Yummy",
+    image: "/images/white%20karahi.jpg",
+    description: "Karahi",
     price: 900,
-    available: true
+    available: true,
   },
-
- {
+  {
     name: "Kabab",
     category: "Qorma",
     image: "/images/kabab.jpg",
-    description: "Its a very Yummy",
+    description: "Grilled kabab",
     price: 600,
-    available: true
+    available: true,
   },
-  
- {
-    name: "Cheezy Mirch",
+  {
+    name: "Cheesy Mirch",
     category: "Qorma",
     image: "/images/vege.jpg",
-    description: "Its a very Yummy",
+    description: "Vegetable dish",
     price: 600,
-    available: true
+    available: true,
   },
-
-   {
+  {
     name: "Fruit Salad",
-    category: "Healthy food",
+    category: "Healthy Food",
     image: "/images/fruitsalad.jpg",
-    description: "Its a very Yummy",
+    description: "Fruits",
     price: 600,
-    available: true
+    available: true,
   },
   {
     name: "Salad",
-    category: "Healthy food",
+    category: "Healthy Food",
     image: "/images/apple.jpg",
-    description: "Its a very Yummy",
+    description: "Fresh salad",
     price: 300,
-    available: true
+    available: true,
   },
-    {
-    name: "Sandwitch",
-    category: "Healthy food",
+  {
+    name: "Sandwich",
+    category: "Healthy Food",
     image: "/images/fastfood.jpg",
-    description: "Its a very healthy for eating",
+    description: "Healthy sandwich",
     price: 600,
-    available: true
+    available: true,
   },
-    {
+  {
     name: "Soup",
-    category: "Healthy food",
+    category: "Healthy Food",
     image: "/images/soup.jpg",
-    description: "Its a very Yummy",
+    description: "Soup",
     price: 900,
-    available: true
+    available: true,
   },
-{
-    name: "Shuwarma",
+  {
+    name: "Shawarma",
     category: "Fast Food",
     image: "/images/shuarma.jpg",
-    description: "Classic shuwarma with fresh basil",
+    description: "Shawarma",
     price: 400,
-    available: true
-},
- {
-    name: "Suchi",
+    available: true,
+  },
+  {
+    name: "Sushi",
     category: "Sea Food",
     image: "/images/sea.jpg",
-    description: "Grilled suchi with spices",
+    description: "Sushi",
     price: 1800,
-    available: true
+    available: true,
   },
-
- {
-    name: " Daal Rice",
+  {
+    name: "Dal Rice",
     category: "Rice",
     image: "/images/dal.jpg",
-    description: "dal chawal is the best food for pakistani",
+    description: "Dal chawal",
     price: 750,
-    available: true
+    available: true,
   },
-
-]
-
-
+];
 
 module.exports = { foodItems };
-
-  // Generate unique categories
- const foodCategories = [...new Set(foodItems.map(item => item.category))].map(
-   (cat, index) => ({
-      _id: index + 1,
-       categoryName: cat
-     })
-   );
-
-   // API Route
-     router.get("/", (req, res) => { res.json([foodItems, foodCategories]);
- });
-   module.exports = router;
